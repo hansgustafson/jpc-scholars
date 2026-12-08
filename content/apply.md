@@ -43,7 +43,7 @@ International scholars are welcome (must be eligible to receive payment from a U
         - Share a personal story of interreligious encounter that you believe illuminates an important insight about Interreligious Studies.
         - OR: Discuss the relationship of the academic field and the world of practice, with some reflection on how you might pursue public-facing work.
 3. **Reference contact information:** The name and email address of one reference person (mentor, advisor, colleague, or supervisor) who can speak to your scholarly promise and readiness for this program. We will send your reference a brief online form requesting their support (2–3 questions, approximately 10 minutes to complete).
-4. **Basic information:** contact information; current institutional affiliation and position; career stage (PhD student, postdoc, faculty, etc.); citizenship/visa status (for travel planning); any anticipated scheduling conflicts during the fellowship year; and whether any reviewer has advised you or written a reference for you.
+4. **Basic information:** contact information; current institutional affiliation and position; career stage (PhD student, postdoc, faculty, etc.); citizenship/visa status (for travel planning); any anticipated scheduling conflicts during the fellowship year; and the faculty who have advised you and anyone who has written a reference for you in the past three years.
 
 ## Selection criteria
 
