@@ -62,14 +62,14 @@ The national gathering each November, where scholars take part in AIIS and AAR e
 <div class="pair" markdown="1">
 <div markdown="1">
 ### Fall
-- **Virtual community engagement** (approx. 3 hours per month), including cohort dialogue, peer coaching, research exchange, and professional development
-- **AAR/AIIS Annual Meeting** (November): in collaboration with AIIS, appropriate opportunities are identified for scholars to share their work with a scholarly audience
+- **Virtual community engagement** (approx. 3 hours per month), including cohort dialogue, research exchange, networking opportunities with other leaders in the field, and professional development. Includes 1-on-1 coaching/conversation.
+- **AAR/AIIS Annual Meeting** (November): in collaboration with AIIS, appropriate opportunities are identified for scholars to share their work with a scholarly audience. Also, taking advantage of the conference location in Washington D.C., the cohort will meet with individuals working at the intersection of politics and religion/interreligious engagement.
 - **Residency planning** for the four-day spring residency at the University of St. Thomas
 </div>
 <div markdown="1">
 ### Spring
 - **Virtual community engagement** continues (approx. 3 hours per month)
-- **UST residency** (four days): public- and academic-facing scholar presentations, cohort workshops, pedagogy development, a public program led by the Senior Scholar(s), and community engagement
+- **UST residency** (four days): public- and academic-facing scholar presentations, cohort workshops (specific to cohort interests), a public program led by the Senior Scholar, and community engagement
 - **Public-facing blog post or short essay** for the JPC website
 - **JPC Scholars alumni network**, including an invitation, not a requirement, to take part in the next AAR/AIIS as alumni
 </div>
@@ -94,7 +94,7 @@ Selected scholars will:
 ### For your scholarship
 - Work closely with established leaders in the field
 - Receive sustained feedback on your research
-- Develop professional skills in pedagogy, peer-coaching, collaborative academic practice, and public scholarship
+- Develop professional skills in public scholarship, pedagogy, and collaborative academic practice
 - Distinguish yourself in a competitive academic job market
 </div>
 <div markdown="1">

@@ -345,7 +345,7 @@ def build_cohort(c):
         parts.append(f'<blockquote class="pull"><p>“{esc(q["text"].strip())}”</p><cite>{esc(q["attribution"])}</cite></blockquote>')
     if c.get("senior_scholars_why"):
         w = c["senior_scholars_why"]
-        parts.append(f'<div class="why"><h3>{esc(w["heading"])}</h3><ul>' + "".join(f"<li>{esc(x)}</li>" for x in w["points"]) + "</ul></div>")
+        parts.append(f'<div class="why"><h3>{esc(w["heading"])}</h3>' + (f'<p>{esc(w["intro"])}</p>' if w.get("intro") else "") + '<ul>' + "".join(f"<li>{esc(x)}</li>" for x in w["points"]) + "</ul></div>")
     parts.append("</section>")
     parts.append(f'<section aria-labelledby="f-h"><h2 id="f-h">{esc(c.get("fellows_heading", "Scholars"))}</h2>')
     if c.get("fellows"):
