@@ -5,6 +5,7 @@ senior_scholars_heading: Senior Scholars-in-Residence
 senior_scholars:
   - name: M. Cooper Minister, Ph.D.
     slug: cooper-minister
+    home_position: Professor of Religion, Shenandoah University
     position: >-
       Professor of Religion | Affiliate Faculty in Gender Studies | Director of
       Shenandoah Conversations, Shenandoah University
@@ -49,6 +50,7 @@ senior_scholars:
 
   - name: Kevin Minister, Ph.D.
     slug: kevin-minister
+    home_position: Professor of Religion, Shenandoah University
     position: >-
       Professor of Religion | Affiliate Faculty in Environmental Studies |
       Director of Shenandoah Conversations, Shenandoah University
@@ -169,6 +171,7 @@ fellows:
 
   - name: Soren Hessler
     slug: soren-hessler
+    home_position: Assistant Professor in the Practice of Leadership and Administration, Candler School of Theology, Emory University
     position: >-
       Assistant Professor in the Practice of Leadership and Administration |
       Director of the M.A. in Religion and Leadership Program, Candler School

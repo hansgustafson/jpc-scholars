@@ -169,6 +169,48 @@ def call_box(depth, where="home"):
     return f'<section class="callbox" aria-labelledby="call-h"><p class="eyebrow">Next cohort</p><h2 id="call-h">{esc(head)}</h2>{ss_line}{date_html}<div class="callbox-cta">{cta}</div></section>'
 
 
+def call_feature(depth):
+    """Prominent call band for the home page, with the Senior Scholar's photo."""
+    call = SITE["call"]
+    cohort = BY_YEAR.get(call["cohort"], {})
+    ss = cohort.get("senior_scholars") or []
+    y = years(call["cohort"])
+    status = call.get("status", "upcoming")
+    dates = call.get("dates") or []
+    rows = "".join(f'<li><span>{esc(d["label"])}</span><span>{esc(d["date"])}</span></li>' for d in dates)
+    date_html = f'<ul class="dates">{rows}</ul>' if rows else ""
+    opens = next((d["date"] for d in dates if d["label"].lower().startswith("call opens")), "")
+    apply_link = f'<a class="text-link" href="{link("apply/", depth)}">Eligibility and how to apply</a>'
+    if status == "open" and call.get("form_url"):
+        eyebrow = "Call for applications: now open"
+        head = f"Applications are open for the {y} cohort"
+        cta = f'<a class="button" href="{esc(call["form_url"])}">Apply now</a> {apply_link}'
+    elif status == "closed":
+        eyebrow = "Call for applications"
+        head = f"Applications for {y} are closed"
+        cta = '<p class="muted">Selected scholars will be announced on the Scholars page.</p>'
+    else:
+        eyebrow = "Call for applications"
+        head = f"Applications for the {y} cohort open {opens}" if opens else f"The {y} cohort"
+        cta = apply_link
+    people = ""
+    if ss:
+        role = "Senior Scholars-in-Residence" if len(ss) > 1 else "Senior Scholar-in-Residence"
+        cards = "".join(
+            f'<a class="feature-person" href="{link("scholars/" + call["cohort"] + "/", depth)}#{esc(p["slug"])}">'
+            f'{photo(p["slug"], p["name"], depth)}<span><strong>{esc(p["name"].split(",")[0])}</strong>'
+            f'<span class="muted">{esc(role)}, {y}</span></span></a>'
+            for p in ss
+        )
+        people = f'<div class="feature-people">{cards}</div>'
+        lead = f"<p>Join a cohort of emerging scholars mentored by {esc(join_names(names(ss)))}.</p>"
+    else:
+        lead = ""
+    return (f'<section class="callfeature" aria-labelledby="callf-h"><div class="callfeature-body">'
+            f'<p class="eyebrow">{esc(eyebrow)}</p><h2 id="callf-h">{esc(head)}</h2>{lead}{date_html}'
+            f'<div class="callbox-cta">{cta}</div></div>{people}</section>')
+
+
 # ---------- layout ----------
 
 def page(title, body, depth, active=None, lede=None, hero=None, main_class=""):
@@ -231,11 +273,15 @@ def build_home():
     cur = BY_YEAR[SITE["current_cohort"]]
     y = years(cur["year"])
     c = SITE["contact"]
+    call = SITE["call"]
+    hero_apply = ""
+    if call.get("status") == "open" and call.get("form_url"):
+        hero_apply = f'<a class="button button-light" href="{esc(call["form_url"])}">Apply for {years(call["cohort"])}</a>'
     hero = f"""<header class="hero"><div class="wrap">
 <p class="eyebrow">University of St. Thomas · St. Paul, Minnesota</p>
 <h1>{esc(SITE['title'])}</h1>
 <p class="lede">{esc(SITE['tagline'])}</p>
-<div class="hero-cta"><a class="button button-light" href="{link('fellowship/', d)}">About the fellowship</a><a class="text-link light" href="{link('apply/', d)}">How to apply</a></div>
+<div class="hero-cta">{hero_apply}<a class="button button-light" href="{link('fellowship/', d)}">About the fellowship</a><a class="text-link light" href="{link('apply/', d)}">How to apply</a></div>
 </div></header>"""
     gath = "".join(
         f'''<figure class="gathering"><img src="{link('assets/images/photos/' + g['image'], d)}" alt="{esc(g['alt'])}" loading="lazy"><figcaption><h3>{esc(g["title"])}</h3><p>{esc(g["text"])}</p></figcaption></figure>'''
@@ -243,14 +289,12 @@ def build_home():
     )
     def card(p):
         return (f'<li><a href="{link("scholars/" + cur["year"] + "/", d)}#{esc(p["slug"])}">{photo(p["slug"], p["name"], d, "sm")}'
-                f'<span><strong>{esc(p["name"].split(",")[0])}</strong><span class="muted">{esc(p["position"].split("|")[0].strip())}</span></span></a></li>')
+                f'<span><strong>{esc(p["name"].split(",")[0])}</strong><span class="muted">{esc(p.get("home_position") or p["position"].split("|")[0].strip())}</span></span></a></li>')
     ss = cur.get("senior_scholars", [])
     body = f"""
-<div class="home-grid">
+{call_feature(d)}
 <section class="intro"><h2>About the fellowship</h2><p>{esc(HOME['intro'])}</p>
 <p><a class="text-link" href="{link('fellowship/', d)}">What scholars receive and commit to</a></p></section>
-{call_box(d)}
-</div>
 <section aria-labelledby="g-h"><h2 id="g-h" class="section-title">Three signature gatherings</h2>
 <div class="gatherings">{gath}</div></section>
 <section class="current" aria-labelledby="cur-h">
