@@ -204,3 +204,14 @@ html { scroll-behavior: smooth; }
   .callfeature { grid-template-columns: minmax(0, 1fr); padding: 24px; }
   .feature-person .avatar { width: 140px; height: 140px; }
 }
+
+/* home: larger Senior Scholar photos (at least the size of the director's) */
+.roster-senior { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.roster-senior a { grid-template-columns: 140px minmax(0, 1fr); gap: 18px; }
+.roster-senior .avatar { width: 140px; height: 140px; }
+.roster-senior a strong { font-size: 1.1rem; }
+@media (max-width: 760px) {
+  .roster-senior { grid-template-columns: minmax(0, 1fr); }
+  .roster-senior a { grid-template-columns: 120px minmax(0, 1fr); }
+  .roster-senior .avatar { width: 120px; height: 120px; }
+}

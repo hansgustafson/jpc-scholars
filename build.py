@@ -287,8 +287,8 @@ def build_home():
         f'''<figure class="gathering"><img src="{link('assets/images/photos/' + g['image'], d)}" alt="{esc(g['alt'])}" loading="lazy"><figcaption><h3>{esc(g["title"])}</h3><p>{esc(g["text"])}</p></figcaption></figure>'''
         for g in HOME["gatherings"]
     )
-    def card(p):
-        return (f'<li><a href="{link("scholars/" + cur["year"] + "/", d)}#{esc(p["slug"])}">{photo(p["slug"], p["name"], d, "sm")}'
+    def card(p, size="sm"):
+        return (f'<li><a href="{link("scholars/" + cur["year"] + "/", d)}#{esc(p["slug"])}">{photo(p["slug"], p["name"], d, size)}'
                 f'<span><strong>{esc(p["name"].split(",")[0])}</strong><span class="muted">{esc(p.get("home_position") or p["position"].split("|")[0].strip())}</span></span></a></li>')
     ss = cur.get("senior_scholars", [])
     body = f"""
@@ -300,7 +300,7 @@ def build_home():
 <section class="current" aria-labelledby="cur-h">
 <div class="section-head"><h2 id="cur-h">The {y} cohort</h2></div>
 <h3 class="roster-label">{esc(cur['senior_scholars_heading'])}</h3>
-<ul class="roster roster-senior">{"".join(card(p) for p in ss)}</ul>
+<ul class="roster roster-senior">{"".join(card(p, "lg") for p in ss)}</ul>
 <h3 class="roster-label">Scholars</h3>
 <ul class="roster">{"".join(card(f) for f in cur.get("fellows", []))}</ul>
 <p><a class="text-link" href="{link('scholars/' + cur['year'] + '/', d)}">Read their full profiles</a></p>
