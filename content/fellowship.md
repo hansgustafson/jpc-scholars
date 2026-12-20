@@ -19,7 +19,7 @@ The fellowship brings scholars together through three major engagements during t
 <img src="{{root}}assets/images/photos/virtual-community.jpg" alt="Illustration of a laptop showing a grid of video-call participants" loading="lazy">
 
 ### Virtual community
-A sustained online cohort engagement of approximately 3 hours per month, including group dialogue, research exchange, peer coaching, and 2–3 one-on-one mentorship sessions with the Senior Scholar(s).
+A sustained online cohort engagement of approximately 3 hours per month, including cohort dialogue, research exchange, networking with leaders in the field, professional development, and 1-on-1 coaching or conversation with the Senior Scholar(s).
 </div>
 <div markdown="1">
 <img src="{{root}}assets/images/photos/residency.jpg" alt="A stone building with an arched gateway, flower beds, and lawn on the University of St. Thomas campus in St. Paul" loading="lazy">
@@ -49,7 +49,7 @@ The national gathering each November, where scholars take part in AIIS and AAR e
 ### Professional development and visibility
 - Supported opportunity to share research with a scholarly audience at the AAR, with presentation venues identified in collaboration with AIIS
 - Opportunity to present work to public, community, and academic audiences during the UST residency
-- Development of professional skills in pedagogy, peer-coaching, public scholarship, and collaborative academic practice, along with ongoing visibility and the cultivation of a scholarly peer network
+- Development of professional skills in pedagogy, public scholarship, and collaborative academic practice, along with ongoing visibility and the cultivation of a scholarly peer network
 - Professional designation as “Jay Phillips Center Scholar in Interreligious Studies ({{call_year}})”
 
 ### Scholarly outcomes
