@@ -157,14 +157,18 @@ def call_box(depth, where="home"):
         ss_line = f"<p>{esc(join_names(names(ss)))} {verb} as {role} for {y}.</p>"
     if status == "open" and call.get("form_url"):
         head = f"Applications are open for the {y} cohort"
-        cta = f'<a class="button" href="{esc(call["form_url"])}">Open the application form</a>'
+        # The form link appears only under "How to apply" on the Apply page, so applicants read first.
+        if where == "apply":
+            cta = "<p>Please read the eligibility and requirements below. The application form is linked under “How to apply.”</p>"
+        else:
+            cta = f'<a class="button" href="{link("apply/", depth)}">Eligibility and how to apply</a>'
     elif status == "closed":
         head = f"Applications for {y} are closed"
         cta = '<p class="muted">Selected scholars will be announced on the Scholars page.</p>'
     else:
         head = f"The {y} cohort"
         cta = "<p>The call for applications will be posted here.</p>"
-    if where != "apply":
+    if where != "apply" and status != "open":
         cta +=f' <a class="text-link" href="{link("apply/", depth)}">Eligibility and how to apply</a>'
     return f'<section class="callbox" aria-labelledby="call-h"><p class="eyebrow">Next cohort</p><h2 id="call-h">{esc(head)}</h2>{ss_line}{date_html}<div class="callbox-cta">{cta}</div></section>'
 
