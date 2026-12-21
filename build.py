@@ -184,7 +184,8 @@ def call_feature(depth):
     if status == "open" and call.get("form_url"):
         eyebrow = "Call for applications: now open"
         head = f"Applications are open for the {y} cohort"
-        cta = f'<a class="button" href="{esc(call["form_url"])}">Apply now</a> {apply_link}'
+        # No direct form link on the home page: applicants read the Apply page first.
+        cta = f'<a class="button" href="{link("apply/", depth)}">Eligibility and how to apply</a>'
     elif status == "closed":
         eyebrow = "Call for applications"
         head = f"Applications for {y} are closed"
@@ -276,7 +277,7 @@ def build_home():
     call = SITE["call"]
     hero_apply = ""
     if call.get("status") == "open" and call.get("form_url"):
-        hero_apply = f'<a class="button button-light" href="{esc(call["form_url"])}">Apply for {years(call["cohort"])}</a>'
+        hero_apply = f'<a class="button button-light" href="{link("apply/", d)}">Apply for {years(call["cohort"])}</a>'
     hero = f"""<header class="hero"><div class="wrap">
 <p class="eyebrow">University of St. Thomas · St. Paul, Minnesota</p>
 <h1>{esc(SITE['title'])}</h1>
