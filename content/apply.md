@@ -43,7 +43,7 @@ International scholars are welcome (must be eligible to receive payment from a U
         - Share a personal story of interreligious encounter that you believe illuminates an important insight about Interreligious Studies.
         - OR: Discuss the relationship of the academic field and the world of practice, with some reflection on how you might pursue public-facing work.
 3. **Reference contact information:** The name and email address of one reference person (mentor, advisor, colleague, or supervisor) who can speak to your scholarly promise and readiness for this program. We will send your reference a brief online form requesting their support (2–3 questions, approximately 10 minutes to complete).
-4. **Basic information:** contact information; current institutional affiliation and position; career stage (PhD student, postdoc, faculty, etc.); citizenship/visa status (for travel planning); any anticipated scheduling conflicts during the fellowship year; and the faculty who have advised you and anyone who has written a reference for you in the past three years.
+4. **Basic information:** contact information; current institutional affiliation and position; career stage (PhD student, postdoc, faculty, etc.); eligibility to receive payment from a U.S. institution and to travel to the United States; any anticipated scheduling conflicts during the fellowship year; and the faculty who have advised you and anyone who has written a reference for you in the past three years.
 
 ## Selection criteria
 
@@ -65,7 +65,7 @@ We seek to build a diverse cohort that reflects different career stages, researc
 
 Complete applications are submitted through the online application form. You will upload your CV (PDF) and enter your short answers, reference contact, and basic information directly in the form.
 
-The form is hosted through Google Forms. To upload your CV, Google requires applicants to sign in with a Google account; any Google account works, including one created with your institutional email address. If you prefer not to use one, you may request a PDF version of the application from Dr. Hans Gustafson (hsgustafson@stthomas.edu) with the subject line “Request for PDF Application – JPC Scholars Program,” and submit the completed PDF by email.
+The form is hosted by the University of St. Thomas on Qualtrics. You do not need an account. You may stop and return to finish later, but only on the same computer and browser. We suggest writing your short answers in a separate document first and pasting them in. If you cannot use the online form, contact Dr. Hans Gustafson (hsgustafson@stthomas.edu).
 
 ### Questions about your application?
 Contact Dr. Hans Gustafson, Director, Jay Phillips Center for Interreligious Studies, at hsgustafson@stthomas.edu. We’re happy to answer questions about eligibility, application materials, or the program structure.
